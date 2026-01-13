@@ -1,13 +1,10 @@
 ## 🦖 Dinosaur Exploder Wiki
 
-### 🏠 [Home](Home)
-
----
-
 ### 📦 Installation Guides
 - [Java 21+ Installation](Java-Installation-Guide)
 - [Node.js 20+ Installation](Node.js-Installation-Guide)
 
+<!-- 
 ---
 
 ### 🎮 Game
@@ -33,4 +30,4 @@
 ### 📚 Resources
 - [FAQ](FAQ)
 - [Changelog](Changelog)
-- [Roadmap](Roadmap)
+- [Roadmap](Roadmap) -->
