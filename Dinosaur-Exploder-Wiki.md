@@ -39,7 +39,7 @@ Dinosaur Exploder is an open-source arcade game that combines:
 
 ### Run the Documentation Website
 
-1. **Install Node.js 20+** - See [Node.js Installation Guide](Node.js-Installation-Guide)
+1. **Install Node.js 20+** - See [Node.js Installation Guide](https://github.com/jvondermarck/dinosaur-exploder/wiki/Installation-Guide-for-Next.js-App)
 2. **Clone the repository:**
    ```bash
    git clone https://github.com/jvondermarck/dinosaur-exploder.git
