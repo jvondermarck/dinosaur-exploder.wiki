@@ -9,6 +9,11 @@
 - **[Java Installation Guide](https://github.com/jvondermarck/dinosaur-exploder/wiki/Java-Installation-Guide)** - Install Java 21+ on macOS, Windows, and Linux
 - **[Website Setup](https://github.com/jvondermarck/dinosaur-exploder/wiki/Node.js-Installation-Guide)** - Run the Next.js documentation site locally
 
+### 🕹️ Game
+
+- **[Game architecture](https://github.com/jvondermarck/dinosaur-exploder/wiki/%F0%9F%8F%9B%EF%B8%8F-Architecture-Overview:-Dinosaur-Exploder)** - Understand more about the game architecture [last updated: 7th May 2026]
+
+<!--
 ---
 
 > [!WARNING]
@@ -39,5 +44,6 @@
 - [Roadmap](Roadmap)
 
 ---
+-->
 
 **Happy Gaming!  🎮🦖**
