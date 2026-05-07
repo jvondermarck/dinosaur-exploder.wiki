@@ -2,6 +2,9 @@
 - [Java 21+ Installation](Java-Installation-Guide)
 - [Node.js 20+ Installation](Node.js-Installation-Guide)
 
+### 🕹️ Game
+- [🏛️ Architecture Overview: Dinosaur Exploder](https://github.com/jvondermarck/dinosaur-exploder/wiki/%F0%9F%8F%9B%EF%B8%8F-Architecture-Overview:-Dinosaur-Exploder)
+
 <!-- 
 ---
 
