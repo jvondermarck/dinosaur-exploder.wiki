@@ -1,3 +1,5 @@
+[Last updated: 7th May 2026]
+
 ## 1. High-Level Architecture
 The system follows a **Layered MVC + ECS** pattern:
 *   **Bootstrap Layer:** Handles the dual-target (Desktop/Web) launch logic.
