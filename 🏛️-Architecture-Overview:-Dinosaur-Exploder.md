@@ -1,9 +1,3 @@
-# 🏛️ Dinosaur Exploder: Full Architecture Wiki
-
-This page provides a comprehensive 100% coverage map of the Dinosaur Exploder architecture. It is designed to explain how the **FXGL (JavaFX Game Library)** framework is utilized alongside custom managers and the **Entity-Component-System (ECS)** pattern.
-
----
-
 ## 1. High-Level Architecture
 The system follows a **Layered MVC + ECS** pattern:
 *   **Bootstrap Layer:** Handles the dual-target (Desktop/Web) launch logic.
