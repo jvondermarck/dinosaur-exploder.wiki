@@ -1,6 +1,6 @@
-# Java 21+ Installation Guide
+# Java 25+ Installation Guide
 
-This guide covers how to install Java 21 (or greater) on macOS, Windows, and Linux, along with setting up the `JAVA_HOME` environment variable.
+This guide covers how to install Java 25 (or greater) on macOS, Windows, and Linux, along with setting up the `JAVA_HOME` environment variable.
 
 ## Table of Contents
 - [macOS Installation](#macos-installation)
@@ -20,14 +20,14 @@ This guide covers how to install Java 21 (or greater) on macOS, Windows, and Lin
    brew update
    ```
 
-2. **Install OpenJDK 21:**
+2. **Install OpenJDK 25:**
    ```bash
-   brew install openjdk@21
+   brew install openjdk@25
    ```
 
-3. **Create symlink (if needed):**
+3. **Create symlink (if needed - example below):**
    ```bash
-   sudo ln -sfn $(brew --prefix openjdk@21)/libexec/openjdk.jdk /Library/Java/JavaVirtualMachines/openjdk-21.jdk
+   sudo ln -sfn $(brew --prefix openjdk@25)/libexec/openjdk.jdk /Library/Java/JavaVirtualMachines/openjdk-25.jdk
    ```
 
 ### Alternative: Manual Installation
@@ -45,20 +45,20 @@ This guide covers how to install Java 21 (or greater) on macOS, Windows, and Lin
 ### Using the Installer (Recommended)
 
 1. **Download the installer:**
-   - Visit [Oracle JDK Downloads](https://www.oracle.com/java/technologies/downloads/) or [Adoptium](https://adoptium.net/)
-   - Download the Windows `.msi` or `.exe` installer for Java 21
+   - Visit [Oracle JDK Downloads](https://www.oracle.com/java/technologies/downloads/#java25) or [Adoptium](https://adoptium.net/)
+   - Download the Windows `.msi` or `.exe` installer for Java 25
 
 2. **Run the installer:**
    - Double-click the downloaded file
    - Follow the installation wizard
-   - Note the installation path (typically `C:\Program Files\Java\jdk-21`)
+   - Note the installation path (typically `C:\Program Files\Java\jdk-25`)
 
 3. **Continue to [Setting up JAVA_HOME on Windows](#windows)**
 
 ### Using ZIP Archive
 
-1. Download the ZIP version of JDK 21
-2. Extract to a directory (e.g., `C:\Java\jdk-21`)
+1. Download the ZIP version of JDK 25
+2. Extract to a directory (e.g., `C:\Java\jdk-25`)
 3. Continue to [Setting up JAVA_HOME on Windows](#windows)
 
 ---
@@ -71,8 +71,8 @@ This guide covers how to install Java 21 (or greater) on macOS, Windows, and Lin
 # Update package lists
 sudo apt update
 
-# Install OpenJDK 21
-sudo apt install openjdk-21-jdk
+# Install OpenJDK 25
+sudo apt install openjdk-25-jdk
 
 # Verify installation
 java -version
@@ -81,31 +81,31 @@ java -version
 ### Red Hat/CentOS/Fedora
 
 ```bash
-# Install OpenJDK 21
-sudo yum install java-21-openjdk-devel
+# Install OpenJDK 25
+sudo yum install java-25-openjdk-devel
 
 # Or for newer versions:
-sudo dnf install java-21-openjdk-devel
+sudo dnf install java-25-openjdk-devel
 ```
 
 ### Arch Linux
 
 ```bash
-# Install OpenJDK 21
-sudo pacman -S jdk21-openjdk
+# Install OpenJDK 25
+sudo pacman -S jdk25-openjdk
 ```
 
 ### Manual Installation (All Linux Distributions)
 
 1. **Download the tar.gz archive:**
    ```bash
-   wget https://download.oracle.com/java/21/latest/jdk-21_linux-x64_bin.tar.gz
+   wget https://download.oracle.com/java/25/latest/jdk-25_linux-x64_bin.tar.gz
    ```
 
 2. **Extract to /opt:**
    ```bash
    sudo mkdir -p /opt/java
-   sudo tar -xzf jdk-21_linux-x64_bin.tar.gz -C /opt/java
+   sudo tar -xzf jdk-25_linux-x64_bin.tar.gz -C /opt/java
    ```
 
 3. **Continue to [Setting up JAVA_HOME on Linux](#linux)**
@@ -118,7 +118,7 @@ sudo pacman -S jdk21-openjdk
 
 1. **Find your Java installation path:**
    ```bash
-   /usr/libexec/java_home -v 21
+   /usr/libexec/java_home -v 25
    ```
 
 2. **Add to your shell profile** (`.zshrc` for Zsh or `.bash_profile` for Bash):
@@ -127,7 +127,7 @@ sudo pacman -S jdk21-openjdk
    nano ~/.zshrc
 
    # Add these lines:
-   export JAVA_HOME=$(/usr/libexec/java_home -v 21)
+   export JAVA_HOME=$(/usr/libexec/java_home -v 25)
    export PATH="$JAVA_HOME/bin: $PATH"
    ```
 
@@ -147,7 +147,7 @@ sudo pacman -S jdk21-openjdk
 2. **Create JAVA_HOME variable:**
    - Under "System variables", click "New"
    - Variable name: `JAVA_HOME`
-   - Variable value: `C:\Program Files\Java\jdk-21` (adjust to your installation path)
+   - Variable value: `C:\Program Files\Java\jdk-25` (adjust to your installation path)
    - Click "OK"
 
 3. **Update PATH variable:**
@@ -167,13 +167,13 @@ sudo pacman -S jdk21-openjdk
    nano ~/. bashrc
 
    # Add these lines (adjust path if using manual installation):
-   export JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64
+   export JAVA_HOME=/usr/lib/jvm/java-25-openjdk-amd64
    export PATH=$JAVA_HOME/bin: $PATH
    ```
 
    For manual installation in `/opt`:
    ```bash
-   export JAVA_HOME=/opt/java/jdk-21
+   export JAVA_HOME=/opt/java/jdk-25
    export PATH=$JAVA_HOME/bin:$PATH
    ```
 
@@ -203,9 +203,9 @@ echo $env:JAVA_HOME # Windows (PowerShell)
 
 **Expected output:**
 ```
-openjdk version "21.0.x" 2024-xx-xx
-OpenJDK Runtime Environment (build 21.0.x+xx)
-OpenJDK 64-Bit Server VM (build 21.0.x+xx, mixed mode, sharing)
+openjdk version "25.0.x" 2025-xx-xx
+OpenJDK Runtime Environment (build 25.0.x+xx)
+OpenJDK 64-Bit Server VM (build 25.0.x+xx, mixed mode, sharing)
 ```
 
 ---
@@ -218,11 +218,11 @@ OpenJDK 64-Bit Server VM (build 21.0.x+xx, mixed mode, sharing)
 # Install SDKMAN!
 curl -s "https://get.sdkman.io" | bash
 
-# Install Java 21
-sdk install java 21-open
+# Install Java 25
+sdk install java 25-open
 
 # Switch between versions
-sdk use java 21-open
+sdk use java 25-open
 ```
 
 ### Using jEnv (macOS/Linux)
@@ -232,10 +232,10 @@ sdk use java 21-open
 brew install jenv
 
 # Add Java version
-jenv add $(/usr/libexec/java_home -v 21)
+jenv add $(/usr/libexec/java_home -v 25)
 
 # Set global version
-jenv global 21
+jenv global 25
 ```
 
 ---
@@ -271,7 +271,7 @@ The `JAVA_HOME` environment variable is essential because:
 
 ## Additional Resources
 
-- [Oracle JDK Documentation](https://docs.oracle.com/en/java/javase/21/)
+- [Oracle JDK Documentation](https://docs.oracle.com/en/java/javase/25/)
 - [OpenJDK Installation Guide](https://openjdk.org/install/)
 - [Adoptium (Eclipse Temurin)](https://adoptium.net/)
 - [SDKMAN!](https://sdkman.io/)
