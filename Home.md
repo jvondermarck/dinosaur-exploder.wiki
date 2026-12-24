@@ -6,7 +6,7 @@
 
 ### 📚 Getting Started
 
-- **[Java Installation Guide](https://github.com/jvondermarck/dinosaur-exploder/wiki/Java-Installation-Guide)** - Install Java 21+ on macOS, Windows, and Linux
+- **[Java Installation Guide](https://github.com/jvondermarck/dinosaur-exploder/wiki/Java-Installation-Guide)** - Install Java 25+ on macOS, Windows, and Linux
 - **[Website Setup](https://github.com/jvondermarck/dinosaur-exploder/wiki/Node.js-Installation-Guide)** - Run the Next.js documentation site locally
 
 ### 🕹️ Game
