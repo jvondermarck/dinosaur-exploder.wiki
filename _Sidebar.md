@@ -1,5 +1,5 @@
 ### 📦 Installation Guides
-- [Java 21+ Installation](Java-Installation-Guide)
+- [Java 25+ Installation](Java-Installation-Guide)
 - [Node.js 20+ Installation](Node.js-Installation-Guide)
 
 ### 🕹️ Game
